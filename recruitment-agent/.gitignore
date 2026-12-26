@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Vector database
+data/chroma_db/
+chroma_db/
+
+# Candidate data
+data/resumes/
+reports/
+
+# Local databases
+*.sqlite
+*.sqlite3
+*.db
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs
+*.log

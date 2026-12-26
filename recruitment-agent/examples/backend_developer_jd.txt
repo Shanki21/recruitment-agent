@@ -1,0 +1,17 @@
+We are hiring a Backend Developer.
+
+Requirements:
+- 3+ years of professional experience.
+- Strong knowledge of Node.js.
+- JavaScript and SQL are mandatory.
+- Experience developing REST APIs is required.
+
+Preferred:
+- AWS
+- Docker
+- Redis
+
+Responsibilities:
+- Develop scalable backend services.
+- Design and maintain REST APIs.
+- Optimize database performance.

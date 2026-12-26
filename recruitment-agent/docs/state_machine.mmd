@@ -1,0 +1,26 @@
+flowchart TD
+    A([START]) --> B[Classify recruiter intent]
+    B --> C{Intent}
+    C -->|New search / JD| D[Parse JD]
+    D --> E[Extract requirements]
+    E --> F[Load and retrieve resumes]
+    F --> G[Build candidate profiles]
+    G --> H[Rank all accessible candidates]
+    H --> I[Round 1: top 10 shortlist]
+    I --> J[Round 2: deep evidence analysis]
+    J --> K[Round 3: preliminary hire/no-hire signal]
+    K --> L[Generate report]
+    C -->|Refine criteria| M[Update requirements]
+    M --> H
+    C -->|Compare candidates| N[Compare top / selected candidates]
+    C -->|Explain ranking| O[Explain scores and evidence]
+    C -->|Interview questions| P[Generate candidate questions]
+    C -->|Accept / help| Q[Prepare response]
+    L --> Q
+    N --> Q
+    O --> Q
+    P --> Q
+    Q --> R[Persist conversation and await feedback]
+    R --> S{Recruiter next turn}
+    S -->|Refine / continue| B
+    S -->|Finish| T([END])
